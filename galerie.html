@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie | Das Archiv von [Name]</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="logo">[Name]<span>Archive</span></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menü">☰</button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Start</a></li>
+            <li><a href="galerie.html" class="active">Galerie</a></li>
+            <li><a href="zitate.html">Zitate</a></li>
+            <li><a href="timeline.html">Timeline</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+        </ul>
+    </div>
+</nav>
+
+<main>
+    <div class="page-header">
+        <div class="eyebrow">Beweismittel</div>
+        <h1>Foto-Galerie</h1>
+        <p>Klick auf ein Bild für die volle Größe. Du kannst die Kategorien oben zum Filtern nutzen.</p>
+    </div>
+
+    <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">Alle</button>
+        <button class="filter-btn" data-filter="party">Party</button>
+        <button class="filter-btn" data-filter="urlaub">Urlaub</button>
+        <button class="filter-btn" data-filter="fails">Fails</button>
+    </div>
+
+    <section class="gallery-grid">
+        <figure class="photo-card" data-category="party">
+            <img src="images/bild1.jpg" alt="Der Vorfall – Party 2025">
+            <figcaption>
+                <span class="tag">Party</span>
+                <h3>Der Vorfall</h3>
+                <p>Niemand weiß mehr genau, wie es so weit kommen konnte.</p>
+            </figcaption>
+        </figure>
+
+        <figure class="photo-card" data-category="urlaub">
+            <img src="images/bild2.jpg" alt="Peak Performance im Urlaub">
+            <figcaption>
+                <span class="tag">Urlaub</span>
+                <h3>Peak Performance</h3>
+                <p>Entspanntester Gesichtsausdruck des Jahres.</p>
+            </figcaption>
+        </figure>
+
+        <figure class="photo-card" data-category="fails">
+            <img src="images/bild3.jpg" alt="Kein Kommentar nötig">
+            <figcaption>
+                <span class="tag">Fails</span>
+                <h3>Ohne Kontext</h3>
+                <p>Dieses Bild spricht komplett für sich selbst.</p>
+            </figcaption>
+        </figure>
+
+        <figure class="photo-card" data-category="party">
+            <img src="images/bild4.jpg" alt="Spät in der Nacht">
+            <figcaption>
+                <span class="tag">Party</span>
+                <h3>Nach 02:00 Uhr</h3>
+                <p>„Ich geh heute wirklich früh heim.“</p>
+            </figcaption>
+        </figure>
+
+        <figure class="photo-card" data-category="urlaub">
+            <img src="images/bild5.jpg" alt="Aussicht genießen">
+            <figcaption>
+                <span class="tag">Urlaub</span>
+                <h3>Model-Pose</h3>
+                <p>Hat mindestens 12 Versuche gebraucht.</p>
+            </figcaption>
+        </figure>
+
+        <figure class="photo-card" data-category="fails">
+            <img src="images/bild6.jpg" alt="Wichtige Entscheidung">
+            <figcaption>
+                <span class="tag">Fails</span>
+                <h3>Gute Idee</h3>
+                <p>Sekunden vor dem Desaster.</p>
+            </figcaption>
+        </figure>
+    </section>
+</main>
+
+<div class="lightbox" id="lightbox">
+    <span class="lightbox-close" id="lightboxClose">&times;</span>
+    <img id="lightboxImg" src="" alt="Vergrößertes Bild">
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+</div>
+
+<footer>
+    <p>Erstellt mit fragwürdigem Humor &bull; Gehostet auf GitHub Pages</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz | Das Archiv von [Name]</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="logo">[Name]<span>Archive</span></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menü">☰</button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Start</a></li>
+            <li><a href="galerie.html">Galerie</a></li>
+            <li><a href="zitate.html">Zitate</a></li>
+            <li><a href="timeline.html">Timeline</a></li>
+            <li><a href="quiz.html" class="active">Quiz</a></li>
+        </ul>
+    </div>
+</nav>
+
+<main>
+    <div class="page-header">
+        <div class="eyebrow">Wissenstest</div>
+        <h1>Wie gut kennst du [Name]?</h1>
+        <p>Die Fragen kannst du ganz einfach oben in der <code>script.js</code> im Array <code>quizData</code> ändern.</p>
+    </div>
+
+    <section class="quiz-box" id="quizContainer"></section>
+</main>
+
+<footer>
+    <p>Erstellt mit fragwürdigem Humor &bull; Gehostet auf GitHub Pages</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
